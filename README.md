@@ -41,7 +41,7 @@ I'm a third-year Computer Engineering student at the University of Ottawa who li
 ---
 
 ## 💼 Experience
-- **Hardware Engineering Intern — NOKIA** · Jan 2026 - May 2026 | Systems hardware verification and R&D.
+- **Hardware Engineering Intern — NOKIA** · Jan 2027 - May 2027 | Systems hardware verification and R&D.
 - **AI and Analytics Intern — NSI** · Sept 2026 - Dec 2026 | Quality assurance software R&D to productization.
 - **Software Engineering Intern — NDR** · April 2026 - Sept 2026 | Mobile application development.
 - **Computer Engineering, University of Ottawa** · Coursework and labs spanning digital design (VHDL/FPGA), embedded systems (STM32), software engineering, and applied AI.
