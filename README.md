@@ -1,13 +1,12 @@
 <div align="center">
 
-<img src="docs/assets/banner.png" alt="Kha (Ben) Nguyen — Computer Engineering" width="100%" />
+<img src="docs/assets/banner.png" alt="Kha (Ben) Nguyen — Computer Engineering" width="50%" />
 
-# Hi, I'm Kha (Ben) Nguyen (check out my portfolio page: https://khavietnguyen.vercel.app/)
+# Hi, I'm Kha (Ben) Nguyen (check out my portfolio page: [![Portfolio](https://img.shields.io/badge/Portfolio-khavietnguyen.vercel.app-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://khavietnguyen.vercel.app/))
 
 ### Computer Engineering student @ University of Ottawa
 **Embedded Systems · Software Development · Applied AI**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-khavietnguyen.vercel.app-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://khavietnguyen.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kha%20Nguyen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kha-nguyen-41959922a)
 [![Email](https://img.shields.io/badge/Email-knguy138@uottawa.ca-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:knguy138@uottawa.ca)
 [![GitHub](https://img.shields.io/badge/GitHub-KhaNguyen--Q-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KhaNguyen-Q)
@@ -18,11 +17,10 @@
 
 ## 👨‍💻 Overview
 
-I'm a third-year Computer Engineering student at the University of Ottawa who likes building things across the full stack of computing — from bare-metal firmware and FPGA logic up through data pipelines, machine-learning services, and polished web front-ends.
+I'm a 4th-year Computer Engineering student at the University of Ottawa who likes building things...
 
-- 🔭 Currently working on mobile app development as a software engineering intern at **NDR**.
-- 🌱 Learning computer control in robotics, advanced C++, iOS/Swift development, and new-venture creation.
-- 👯 Interested in collaborating on embedded systems, communication/networking tools, and interactive software.
+- 🔭 Currently incoming at **NOKIA** as **Hardware Engineering Intern**
+- 🌱 Learning **Mission control system design - Cubesat** 
 - ⚡ Fun fact: 10+ years training in MMA.
 
 ---
@@ -31,6 +29,7 @@ I'm a third-year Computer Engineering student at the University of Ottawa who li
 
 | Project | What it is | Highlights | Stack |
 | --- | --- | --- | --- |
+| [**Portfolio**]((https://khavietnguyen.vercel.app/ ) | Digital alternative to paper resume | Custom SVG animations and event-driven contact system via EmailJS |React · Lucide · Glass morphism · Royal purple |   
 | [**nba-prediction-engine**](https://nbapredictlite.vercel.app/) | End-to-end NBA win-probability & player-projection platform | Data pipeline → feature engineering → models → API + dashboard, Docker-first | Python · FastAPI · Streamlit · scikit-learn · XGBoost · PyTorch · PostgreSQL · Docker |
 | [**stm32-embedded-systems**](https://github.com/KhaNguyen-Q/stm32-embedded-systems) | Bare-metal firmware on an STM32 ARM Cortex-M | Interrupt-driven GPIO/timers/ADC/PWM, modular device drivers, FSM control | C · ARM Assembly · STM32 |
 | [**RISC-single-cycle-processor**](https://github.com/KhaNguyen-Q/RISC-single-cycle-processor) | 8-bit MIPS-style single-cycle CPU in structural VHDL | Full datapath + control unit, R-type/`lw`/`sw`/`beq`/`bne`/`j` | VHDL · Quartus · FPGA |
@@ -53,12 +52,10 @@ I'm a third-year Computer Engineering student at the University of Ottawa who li
 **Languages**
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![VHDL](https://img.shields.io/badge/VHDL-543978?style=flat-square&logo=&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
 **Embedded & Hardware**
@@ -66,7 +63,7 @@ I'm a third-year Computer Engineering student at the University of Ottawa who li
 ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
 ![ARM Cortex-M](https://img.shields.io/badge/ARM%20Cortex--M-0091BD?style=flat-square&logo=arm&logoColor=white)
 ![FPGA](https://img.shields.io/badge/FPGA-Quartus-orange?style=flat-square)
-![RTL / VHDL](https://img.shields.io/badge/RTL%20Design-VHDL-543978?style=flat-square)
+![VHDL](https://img.shields.io/badge/RTL%20Design-VHDL-543978?style=flat-square)
 
 Interrupt-driven design · GPIO · Timers · ADC · PWM · UART · I²C · FSM control
 
@@ -90,7 +87,6 @@ Interrupt-driven design · GPIO · Timers · ADC · PWM · UART · I²C · FSM c
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
 
 ---
 
