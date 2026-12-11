@@ -29,7 +29,7 @@ I'm a 4th-year Computer Engineering student at the University of Ottawa who like
 
 | Project | What it is | Highlights | Stack |
 | --- | --- | --- | --- |
-| [**Portfolio**]((https://khavietnguyen.vercel.app/ ) | Digital alternative to paper resume | Custom SVG animations and event-driven contact system via EmailJS |React · Lucide · Glass morphism · Royal purple |   
+| [**Portfolio**](https://khavietnguyen.vercel.app/ ) | Digital alternative to paper resume | Custom SVG animations and event-driven contact system via EmailJS |React · Lucide · Glass morphism · Royal purple |   
 | [**nba-prediction-engine**](https://nbapredictlite.vercel.app/) | End-to-end NBA win-probability & player-projection platform | Data pipeline → feature engineering → models → API + dashboard, Docker-first | Python · FastAPI · Streamlit · scikit-learn · XGBoost · PyTorch · PostgreSQL · Docker |
 | [**stm32-embedded-systems**](https://github.com/KhaNguyen-Q/stm32-embedded-systems) | Bare-metal firmware on an STM32 ARM Cortex-M | Interrupt-driven GPIO/timers/ADC/PWM, modular device drivers, FSM control | C · ARM Assembly · STM32 |
 | [**RISC-single-cycle-processor**](https://github.com/KhaNguyen-Q/RISC-single-cycle-processor) | 8-bit MIPS-style single-cycle CPU in structural VHDL | Full datapath + control unit, R-type/`lw`/`sw`/`beq`/`bne`/`j` | VHDL · Quartus · FPGA |
